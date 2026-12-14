@@ -172,13 +172,13 @@ const esc = (value) =>
 
 function gradeOf(marks) {
   const m = Number(marks);
-  if (m >= 90) return 'A+';
-  if (m >= 80) return 'A';
-  if (m >= 70) return 'B';
-  if (m >= 60) return 'C';
-  return 'F';
+  if (m >= 90) return 'O';
+  if (m >= 80) return 'E';
+  if (m >= 70) return 'A';
+  if (m >= 60) return 'B';
+  return 'C';
 }
-const gradeKey = (grade) => ({ 'A+': 'aplus', A: 'a', B: 'b', C: 'c', F: 'f' }[grade]);
+const gradeKey = (grade) => ({ 'O': 'outstanding', E: 'e', A: 'a', B: 'b', C: 'c' }[grade]);
 
 function initials(name) {
   const parts = String(name || '').trim().split(/\s+/).filter(Boolean);
