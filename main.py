@@ -122,7 +122,8 @@ from sqlalchemy.orm import Session
 app=FastAPI()
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=["https://fastapi-postgresql-1-7o3h.onrender.com/"],
+    allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"]
 )
